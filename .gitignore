@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Notebook and editor artifacts
+.ipynb_checkpoints/
+.DS_Store
+
+# Experiment outputs
+exp_log/*
+!exp_log/.gitkeep
+
+# Datasets
+datas/*
+!datas/.gitkeep
